@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "preinstall": "node ./scripts/security-guard.cjs"
+  },
+  "overrides": {
+    "axios": "1.13.2",
+    "plain-crypto-js": "0.0.1-security"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0"
+  }
+}
